@@ -85,18 +85,30 @@
 
 ## 五、安装
 
-### Claude Code / 通用 agent
+### 一键脚本（推荐）
 
 ```bash
 git clone https://github.com/Kykyuuka/humanizer-zh-skills.git
-cp -r humanizer-zh-skills/skills/* ~/.claude/skills/
+cd humanizer-zh-skills
+./install.sh                       # 装到 ~/.agents/skills
+./install.sh ~/.claude/skills      # 装到 Claude Code
 ```
-
-### DSH（DeepSeek Harness）
 
 ```powershell
 git clone https://github.com/Kykyuuka/humanizer-zh-skills.git
-Copy-Item -Recurse -Force .\humanizer-zh-skills\skills\* "$env:USERPROFILE\.agents\skills\"
+cd humanizer-zh-skills
+.\install.ps1                                     # 装到 ~\.agents\skills
+.\install.ps1 -Target "$HOME\.claude\skills"      # 装到 Claude Code
+```
+
+### 手动复制
+
+```bash
+cp -r skills/* ~/.claude/skills/
+```
+
+```powershell
+Copy-Item -Recurse -Force .\skills\* "$env:USERPROFILE\.agents\skills\"
 ```
 
 ### 注意
