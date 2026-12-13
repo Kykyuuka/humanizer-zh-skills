@@ -1,4 +1,4 @@
-# 安装五个中文 humanizer skill
+﻿# 安装五个中文 humanizer skill
 # 用法：
 #   .\install.ps1                          # 装到 ~/.agents/skills（DSH 默认）
 #   .\install.ps1 -Target "$HOME\.claude\skills"   # 装到 Claude Code
